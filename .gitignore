@@ -1,0 +1,11 @@
+# 运行时状态（跨项目共享，存在 ~/.qwen/cache/ 下）
+state/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# OS
+.DS_Store
+Thumbs.db
